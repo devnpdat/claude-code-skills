@@ -1,0 +1,5 @@
+{
+  "skill": "pre-review-gate",
+  "prompt": "The reviewer failed my PR last round. Self-review it again before I resend.",
+  "should_trigger": true
+}

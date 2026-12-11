@@ -1,0 +1,5 @@
+{
+  "skill": "task-triage",
+  "prompt": "What's the capital of Australia?",
+  "should_trigger": false
+}

@@ -1,0 +1,5 @@
+{
+  "skill": "task-triage",
+  "prompt": "I need to add refund support across the order and payment services, plus a DB migration. How should we approach this?",
+  "should_trigger": true
+}

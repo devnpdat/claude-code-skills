@@ -1,0 +1,5 @@
+{
+  "skill": "pre-review-gate",
+  "prompt": "Write a haiku about autumn.",
+  "should_trigger": false
+}

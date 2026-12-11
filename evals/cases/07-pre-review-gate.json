@@ -1,0 +1,5 @@
+{
+  "skill": "pre-review-gate",
+  "prompt": "Is my branch ready for review? Do a strict self-review against the acceptance criteria before I open the PR.",
+  "should_trigger": true
+}

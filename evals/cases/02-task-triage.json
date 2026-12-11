@@ -1,0 +1,5 @@
+{
+  "skill": "task-triage",
+  "prompt": "Before we start: which agent techniques fit for this task? It's a multi-module change touching auth.",
+  "should_trigger": true
+}

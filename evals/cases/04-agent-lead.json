@@ -1,0 +1,5 @@
+{
+  "skill": "agent-lead",
+  "prompt": "Delegate this refactor to a worker agent and you review the diff.",
+  "should_trigger": true
+}

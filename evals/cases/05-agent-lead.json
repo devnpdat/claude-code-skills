@@ -1,0 +1,5 @@
+{
+  "skill": "agent-lead",
+  "prompt": "Let the worker implement the pagination fix; you just review and request changes.",
+  "should_trigger": true
+}
